@@ -1,0 +1,21 @@
+highScore 358
+walletCoins 97
+itemExtraLife 0
+itemHeadStartShield 0
+itemCoinBooster 0
+itemMagnetBoost 0
+difficultyIndex 0
+masterVolume 80
+musicVolume 40
+sfxVolume 90
+languageIndex 1
+isFullscreen 1
+charUnlocked 1 0 0 0
+charUpgrade 1 0 0 0
+leaderboardCount 5
+lbEntry 358 13 Robin 87.2498 17 1
+lbEntry 349 16 Robin 83.2082 18 1
+lbEntry 343 11 Robin 87.8479 19 1
+lbEntry 227 7 Robin 63.2849 4 0
+lbEntry 165 3 Robin 66.0067 9 0
+achievements 1 1 1 0 0 1 1
